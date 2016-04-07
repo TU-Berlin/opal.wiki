@@ -1,0 +1,32 @@
+= Documentation for the Opal compilation system =
+
+== Getting started ==
+
+A [wiki:MiniTutorial Mini-Tutorial] provides a short introduction to the Opal compilation tools `ocs` and `oasys`.
+
+== Installation ==
+
+ * [InstallationEnglish Installation Guide]
+ * [InstallationGerman Installations-Anleitung]
+ * [raw-attachment:install.pdf Installation of OCS - for Version 2.4]
+
+== Tutorial ==
+
+ * [raw-attachment:tutorial.pdf The Opal Tutorial]
+
+== Reference manuals ==
+
+ * [raw-attachment:opalreport.pdf The Programming Language Opal - 6th corrected edition]
+ * [//opal/dosfop/2.4a/bibopalicaman Bibliotheca Opalica Reference]
+ * [raw-attachment:bibopalica.pdf Bibliotheca Opalica - A Document on Structured Use And Abuse]
+ * [raw-attachment:userguide.pdf A User’s Guide to the Opal Compilation System (Version 2)]
+ * [raw-attachment:opal-mode.pdf opal-mode for Emacs]
+ * [raw-attachment:OasysManual.pdf Oasys Manual]
+ * Manpages: [raw-attachment:ocs.pdf ocs(1)], [raw-attachment:oc.pdf oc(1)], [raw-attachment:genmake.pdf genmake(1)]
+ * [raw-attachment:DosfopManual.pdf DOSFOP Manual - Literate Programming of Opal programs]
+ * [raw-attachment:hcguide.pdf "Handcoder’s Guide to OCS Version 2 - A (DRAFT) manual for the brave"]
+
+== LaTeX style to typeset Opal programs ==
+
+ * [raw-attachment:dokopal2x.pdf Printing (Opal-)Programs with "opal2x.sty"]
+ * [raw-attachment:opal2x.tar.gz LaTeX sources]

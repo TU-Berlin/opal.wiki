@@ -1,0 +1,77 @@
+= Packages =
+
+== MacOS X ==
+
+We provide an experimental set of installers for the MacOS X platform. For now the Opal Compilation System has been tested on MacOS X 10.6 Snow Leopard, MacOS X 10.7 Lion, and MacOS X 10.8 Mountain Lion.
+The packages containing a binary release of OCS come in two flavours: With and without support for Opal's documentation system DOSFOP. The former one requires a working installation of Tex and the packages below are build against the latest version of [http://www.tug.org/mactex/ MacTex].
+
+The packages below install OCS to {{{/opt/ocs-2.4b/}}} on your system drive. After finishing the installation it is recommend to add the directory containing the Opal executables to your path. To do so add
+{{{
+export PATH=/opt/ocs-2.4b/bin:$PATH
+}}}
+
+to the {{{.profile}}} file in your home directory.
+
+
+=== Requirements ===
+
+All the needed development tools are shipped in Apple's developer package [http://developer.apple.com/xcode/ Xcode]. Starting with Xcode 4.3 the command line tools (which include {{{gcc}}}) need to be installed separately. This could be done by choosing "Preferences", and then picking the "Downloads" panel. There you can download and install the "Command Line Tools" as an optional component. Or you can just install the "Command Line Tools for Xcode" from [http://developer.apple.com/ Apple's developer website] directly. To be able to use the Tk-based {{{OpalWin}}} library, X11 needs to be installed separately, since Apple [http://support.apple.com/kb/HT5293 doesn't include X11] in Mountain Lion any more.
+
+=== 10.8 Mountain Lion (64-bit Intel) ===
+
+ * [raw-attachment:OCS-2.4b-10.8-MountainLion.pkg] {{{ MD5=942dbb2a855787b0fcc2b1123d307ec2 }}}
+ * [raw-attachment:OCS-2.4b-DOSFOP-10.8-MountainLion.pkg] {{{ MD5=dd8cf6a3992b4f376e181947c11cdd44 }}}
+
+
+
+== Older Versions ==
+
+Opal packages for older OCS versions as well as packages for older operating systems. The Opal maintainers do not provided any support for these packages any more, please build the Opal Compilation System from the current source distribution.
+
+=== Ubuntu ===
+
+For now we provide 32-bit and 64-bit packages for Ubuntu 11.10 Oneric (thanks to Benjamin Drung and Katrin Lang). These packages depend on {{{readline}}}, {{{tcl/tk}}} and {{{texinfo}}}.
+
+ * [raw-attachment:opal-compiler_2.4-0ubuntu1_amd64.deb]
+ * [raw-attachment:opal-compiler_2.4-0ubuntu1_i386.deb]
+
+Both packages are signed with our [raw-attachment:opal-packages.asc Opal packages key]:
+ * Key id: {{{8FB9542A}}}
+ * Fingerprint: {{{3AAF 218D AC41 29B1 DCAF  4479 540C 467F 8FB9 542A}}}
+
+We recommend to install the packages using the {{{gdebi-gtk}}} tool.
+
+When using {{{dpkg}}} make sure all dependencies are installed on your system:
+{{{
+sudo apt-get install libreadline6 tcl8.4 tk8.4 texinfo
+}}}
+
+Both packages install the Opal Compilation System to {{{/opt/ocs-2.4}}}. After finishing the installation it is recommend to add the directory containing the Opal executables to your path. To do so add
+{{{
+export PATH=/opt/ocs-2.4/bin:$PATH
+}}}
+
+to the {{{.profile}}} file in your home directory.
+
+=== MacOS X ===
+
+==== 10.6 Snow Leopard (64-bit Intel) ====
+
+The two packages below were built on MacOS X 10.6.8 using GCC 4.2.1 and Tcl/ Tk 8.5.
+
+ * [raw-attachment:OCS-2.4-10.6.8-SnowLeopard.pkg] {{{MD5=04a99a67ed29a03704ed536deef6d080}}}
+ * [raw-attachment:OCS-2.4-DOSFOP-10.6.8-SnowLeopard.pkg] {{{MD5=ca5d0742fe24c2dfa17fa677ccc17a7d}}}
+
+==== 10.7 Lion (64-bit Intel) ====
+
+The two packages below were built on MacOS X 10.7.1 using GCC 4.2.1 and Tcl/ Tk 8.5.
+
+ * [raw-attachment:OCS-2.4-10.7-Lion.pkg] {{{ MD5=3ac443004a9336a3caf366d5e700d6eb }}}
+ * [raw-attachment:OCS-2.4-DOSFOP-10.7-Lion.pkg] {{{ MD5=cf69484205c3b504a881eb517c4b2ed3 }}}
+
+==== 10.8 Mountain Lion (64-bit Intel) ====
+
+The two packages below were built on MacOS X 10.8.1 using GCC 4.2.1. Since Apple [http://support.apple.com/kb/HT5293 doesn't include X11] in Mountain Lion, both packages omit the Tk-based {{{OpalWin}}} library.
+
+ * [raw-attachment:OCS-2.4-10.8-MountainLion.pkg] {{{ MD5=92fccdc71b8e710de1595132c506a995 }}}
+ * [raw-attachment:OCS-2.4-DOSFOP-10.8-MountainLion.pkg] {{{ MD5=ae8e4218298d8e66ecf26253336ce4da }}}

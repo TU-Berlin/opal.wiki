@@ -1,0 +1,25 @@
+= The Opal Compilation System =
+
+The OPAL Compilation System consists of a compiler together with a maintenance system based on GNU-make (ocs), an interpreter (Oasys), a standard library (Bibliotheca Opalica), and a documentation system (DOSFOP).
+
+The current version is 2.4b.
+
+The Opal Compilations System is free software. See the [wiki:License license] for details.
+
+Documentation on the Opal compilation system is available from the [wiki:Documentation Documentation] page. 
+
+== Obtaining the System ==
+
+The latest version 2.4b is available as source distribution:
+  * [raw-attachment:ocs-2.4b.tar.gz] [MD5: 30a4afacb5e2e6d736b11dfacd1fe38b] [SHA256: ddca8e1991345bd27886dba7a6f922b54be77f927828648973fd73b158dd39d5]
+
+There is a quick installation guide (both in english and german) on the [wiki:Documentation Documentation] page.
+
+A still experimental set of packages for MacOS X and Ubuntu can be found  on the [wiki:Packages Packages] page.
+
+== Older releases ==
+ * [raw-attachment:ocs-2.4a.tar.gz] [MD5: e2499cc8c81d4f4d1fab9871be8cf060] [SHA256: e82a9258a3604a9e5572d8276cc766529be1cf3a102bab20152f5ab6e9d7acfd]
+
+ * [raw-attachment:ocs-2.4.tar.gz] [MD5: 79c2a86eb4c60c1b54a0dd7cca9e8f7e] [SHA256: 605065cd1f46e0ca5eb3c3d7becfce0edc66dfc38c5c18a6803182e7178a7b18]
+
+ * [raw-attachment:ocs-2.3n.tar.gz] [MD5: 4a9e2a7ad0ef93f7291a6db90a6145a4] [SHA256: b85a70b83da931dffeb3003df1efa328bea29cb08797ad65ad4e982f84308792]

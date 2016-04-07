@@ -1,0 +1,74 @@
+= Release Notes =
+
+== Release 2.4b (2013-10-10) ==
+ * Added llvm/clang support:
+  * Compile on llvm/clang without warnings (This includes a lot of C99 fixes)
+  * Enable llvm/clang linking
+ * Fixed an assignment/comparison bug in the !Tcl/Tk interface
+
+
+== Release 2.4a (2012-10-02) ==
+
+ * Support for lazy evaluation using explicit `FORCE` and `SUSPEND` primitives.
+ * New `oasys` interaction mode for Emacs.
+ * Some minor additions to Bibliotheca Opalica.
+
+== Release 2.4 (2011-10-05) ==
+
+ * OCS 2.4 adds support for the MacOS X operating system.
+ * The intermediate format (.inter files) has been slightly changed.
+ * `WinFontMetrics` has been added to Opal Windows to query font characteristics.
+
+== Release 2.3n (2010-10-04) ==
+
+Release 2.3n is a bugfix release.
+
+ * OCS can now be compiled natively on 64-bit systems and produce 64-bit executables.
+ * The documentation is included directly in the source tarball.
+
+== Release 2.3m (2008-11-03) ==
+
+Release 2.3m is a bugfix release.
+
+ * Opal can now be compiled under 64-bit linux systems as a 32-bit application. Compile as follows (tested on Ubuntu 8.10):
+{{{
+wget http://www.boundlesssupremacy.com/Cappy/getlibs/getlibs-2.05-all.deb
+sudo dpkg -i getlibs-2.05-all.deb
+sudo apt-get install gcc-multilib ia32-libs libgnomeui32 lib32readline5-dev
+sudo getlibs -p flex-old
+sudo getlibs -p tcl8.5
+sudo getlibs -p tk8.5
+cd ocs
+./configure --enable-m32
+sudo make install
+}}}
+
+ In case the symbolic link `/usr/lib32/libX11.so` does not exist, you have to to create it before starting the build process:
+{{{
+ln -s /usr/lib32/libX11.so.6 /usr/lib32/libX11.so
+ln -s /usr/lib32/libtcl8.5.so.0 /usr/lib32/libtcl8.5.so
+ln -s /usr/lib32/libtk8.5.so.0 /usr/lib32/libtk8.5.so 
+}}}
+
+ * Opal now supports !Tcl/Tk 8.5
+ * Older versions could not be run on the new AFS-mounted file systems for tubIT accounts. FIFOs are now created in subdirectories of `/tmp`.
+
+== Release 2.3k (2006-11-01) ==
+
+Release 2.3k is a bugfix release. It fixes a problem with an undefined symbol `CLK_TCK`.
+
+== Release 2.3j (2004-11-08) ==
+
+Release 2.3j is a bugfix release. This release fixes a problem with the compilation of multi-structure programs under newer versions of binutils.
+
+== Release 2.3i (2003-10-13) ==
+
+Release 2.3i is a bugfix release.
+
+== Release 2.3h (2003-11-11) ==
+
+Release 2.3h is a bugfix release for GCC versions >2.95.
+
+Additionally, the configure script now handles !Tcl/Tk 8.4.
+
+If you have already installed version 2.3g and do not experience any problems, you don't need to upgrade. Also note that the documentation has not been changed since version 2.3g, it just has been repackaged to install to the correct directory. 

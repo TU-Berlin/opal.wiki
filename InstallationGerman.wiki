@@ -1,0 +1,111 @@
+= Installation von Opal =
+
+Dies ist eine kurze Anleitung, um das Opal-System auf dem eigenen Rechner zu installieren. Diese Anleitung deckt den Fall ab, dass es sich bei dem Rechner um ein Linux-System oder MacOS handelt; vermutlich läßt sich die hier beschriebene Prozedur aber auch auf andere Unix-Varianten übertragen.
+
+Opal wird nur als Quellpaket verteilt. Das Installieren dauert zwar länger, aber es ist auch einfacher geworden und nicht von Besonderheiten einer Distribution abhängig.
+
+Bei Problemen bitten wir um eine Nachricht an die Mailingliste opal-users@projects.uebb.tu-berlin.de.
+
+
+== Installation des Opal-Systems ==
+
+Wir beschreiben zunächst die Standard-Methode, um das Opal-System zu installieren.
+
+Benötigt wird das Archiv [raw-attachment:wiki:OCS:ocs-2.4b.tar.gz ocs-2.4b.tar.gz].
+
+Das Opal-System benötigt die Entwicklerversionen der Pakete `tcl`, `tk`, `readline`, `flex` sowie `gcc`, die leider in unterschiedlichen Distributionen unterschiedliche Namen tragen. Unter MacOS X wird `Xcode` benötigt.
+
+Wir nehmen an, dass das Archiv mit den OCS-Quellen im Verzeichnis `/tmp` gelandet ist. Um OCS systemweit unter `/opt/ocs-2.4b` zu installieren, sind die folgenden Schritte als `root` auszuführen:
+{{{
+1) $ cd /tmp
+2) $ gunzip < ocs-2.4b.tar.gz | tar xf -
+3) $ cd ocs-2.4b
+4) $ ./configure
+5) $ make install
+}}}
+
+Soll OCS an einer anderen Stelle, z.B. im eigenen Home-Verzeichnis installiert werden, kann statt des einfachen `configure`-Aufrufs ein Installationsprefix angegeben werden:
+{{{
+$ ./configure --prefix=<directory>
+}}}
+
+In Zeile 4 wird das Opal-System an die Unix-Umgebung angepaßt. `configure` sucht nach Unix-Tools, Bibliotheken, usw. Hier kann es zu Fehlermeldungen kommen, wenn nicht alles gefunden wird. Das ist unter Linux unwahrscheinlich, aber andere Unix-Varianten haben ihre Hilfswerkzeuge, Bibliotheken, usw. möglicherweise an Stellen, an denen `configure` nicht sucht. In diesem Fall sollte das ausführliche [raw-attachment:wiki:Documentation:install.pdf Installation of OCS]  konsultiert werden.
+
+In Zeile 5 wird das Opal-System dann tatsächlich installiert. Das kann eine Weile dauern.
+
+
+== Einrichten von Opal für einen Benutzer ==
+
+Jeder Benutzer muß sich Opal individuell einrichten. Das betrifft insb. den Suchpfad der Shell, aber auch ggf. den Emacs-Mode.
+
+Die folgenden Befehle müssen unter der Kennung des Benutzers eingegeben werden, der das Opal-System benutzen möchte.
+
+Folgende Zeilen in die Datei `~/.bashrc` einfügen:
+{{{
+export PATH=<directory>/bin:$PATH 
+}}}
+Dabei ist `directory` entweder `/opt/ocs-2.4b`, wenn im `configure`-Schritt bei der Installation keine `--prefix` angegeben wurde oder das Verzeichnis, das als `--prefix` angegeben wurde.
+
+Hinweis: Dieser Befehl wirkt erst beim nächsten Einloggen. Es ist aber möglich diesen Befehl auch interaktiv als Shell-Kommando zu verwenden, dann gilt er für die aktuelle Sitzung im jeweiligen Terminal.
+
+== Hat alles geklappt? ==
+
+Für die Tests sollten die Beispiele in ein lokales Verzeichnis kopiert werden:
+{{{
+$ mkdir ~/ocs
+$ cp -r <directory>/examples ~/ocs 
+}}}
+
+=== Funktioniert `ocs`? ===
+
+Zuerst wird getestet, ob das Skript `ocs` funktioniert:
+{{{
+$ ocs info
+You are using `2.4b (11-Oct-2013)'
+located at `/opt/ocs-2.4b'.
+The project ($OCSPROJECT) is not specified.
+}}}
+
+
+=== Funktioniert der Opal-Compiler? ===
+
+Der nächste Test ruft den Opal-Compiler auf, ohne spezielle Bibliotheken zu verwenden:
+{{{
+$ cd ~/ocs/examples/Integrator
+$ ocs
+}}}
+
+Das fertige Programm fragt nach drei Eingaben. Für `f` z.B. `(SIN x)` eingeben, für `a` und `b` zwei reelle Zahlen eingeben.
+{{{
+$ ./integral
+}}}
+
+
+=== Funktioniert die Fenster-Bibliothek? ===
+
+Wenn das folgende Programm funktioniert, sind Tcl und Tk richtig eingebunden.
+{{{
+$ cd ~/ocs/examples/Graphics/Queens
+$ ocs
+$ ./queens
+}}}
+
+Das Programm visualisiert die Suche nach den Lösungen des Acht-Damen-Problems.
+
+
+=== Funktioniert der Opal-Interpreter? ===
+
+{{{
+$ cd ~/ocs/examples/Rational
+$ oasys
+oasys version 1.1e (ocs version 2.4b), (c) 1989-2000 The OPAL Group, TU-Berlin 
+>a Rational.sign
+>f Rational.sign
+Rational.sign>e 6/8 + 3/5
+checking Rational.sign
+checking Rational.impl
+compiling Rational.impl
+starting evaluator process
+27/20
+Rational.sign>q
+}}}

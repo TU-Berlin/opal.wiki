@@ -1,0 +1,7 @@
+= Members of the ÜBB Group =
+
+The ÜBB group is headed by [http://www.uebb.tu-berlin.de/menue/ueber_uns/mitarbeiterinnen/leiter/ Prof. Dr. Peter Pepper].
+
+The Opal compilation system is currently maintained by Christoph Höger, Florian Lorenzen, Judith Rohloff, and Martin Zuber.
+
+The language Opal and the Opal compilation system has been developed by Olaf Brandes, Klaus Didrich, Gottfried Egger, Jürgen Exner, Andreas Fett, Carola Gerke, Wolfgang Grieskamp, Ralf Dziallas, Michael Jatzeck, Torsten Klein, Johannes Labisch, Eckard Lehmann, Antje Lennartz, Christian Maeder, Peter Pepper, Wolfram Schulte, Mario Südholt.

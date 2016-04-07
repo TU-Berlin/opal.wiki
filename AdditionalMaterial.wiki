@@ -1,0 +1,9 @@
+= Additional Material =
+
+== Opal FAQ and more ==
+
+The [http://www.freitagsrunde.org Freitagsrunde] maintains a comprehensive Opal FAQ and a collection of additional material like syntax highlighting files for various editors, precompiled packages, a Linux live distribution including Opal, and a link collection: [http://www.freitagsrunde.org/Opal Opal - FreitagsrundenWiki]
+
+== Netpal: Opal networking ==
+
+Sebastian Lohff has written a networking module in Opal called `netpal`. Its sources and documentation are available: http://seba-geek.de/projects/netpal/
