@@ -1,10 +1,11 @@
-= Opal Related Publications =
+# # Opal Related Publications
+
 
 The following list compiles just the most important papers on Opal. You are invited
 to visit the [http://www.uebb.tu-berlin.de/menue/forschung/publikationen/ archive of papers]
 which have been published by our group.
 
-== General Information About Opal ==
+## ## General Information About Opal
 
 * Peter Pepper:
   
@@ -32,7 +33,7 @@ which have been published by our group.
   **Programming in the Large: the Algebraic-Functional Language OPAL 2alpha**
     in Proceedings of the 9th International Workshop on Implementation of Functional Languages, St Andrews, Scotland, September 1997 (IFL'97), pages 323-338 [[raw-attachment:opal2.ps.gz ps.gz]]
 
-== Special Aspects ==
+## ## Special Aspects
 
 * Thomas Frauenstein, Wolfgang Grieskamp, Peter Pepper, and Mario Südholt:
   
