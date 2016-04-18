@@ -2,7 +2,7 @@
 
 
 The following list compiles just the most important papers on Opal. You are invited
-to visit the [http://www.uebb.tu-berlin.de/menue/forschung/publikationen/ archive of papers]
+to visit the [archive of papers](http://www.uebb.tu-berlin.de/menue/forschung/publikationen/)
 which have been published by our group.
 
 ## General Information About Opal
