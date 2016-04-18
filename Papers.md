@@ -13,8 +13,7 @@ which have been published by our group.
 
 * Klaus Didrich, Andreas Fett, Carola Gerke, Wolfgang Grieskamp, and Peter Pepper:
   
-  **OPAL: Design and Implementation of an Algebraic Programming Language** in Jürg Gutknecht, Programming Languages and System Architectures International Conference Zurich Switzerland March 1994, pages 228-244 [[DesignImplOpal.ps.gz ps.gz]]
-
+  **OPAL: Design and Implementation of an Algebraic Programming Language** in Jürg Gutknecht, Programming Languages and System Architectures International Conference Zurich Switzerland March 1994, pages 228-244 [ps.gz](https://raw.githubusercontent.com/wiki/TU-Berlin/opal/attachments/Papers/DesignImplOpal.ps.gz)
 * J. Exner:
 
   **The OPAL Tutorial** Technical Report 94-9, TU Berlin May 1994 [[raw-attachment:tutorial.pdf pdf]]
